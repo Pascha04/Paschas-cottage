@@ -32,6 +32,20 @@ html {
   --donkerpaars: oklch(0.3843 0.0979 293.78);
   --blauwzwart: oklch(0.1785 0.0991 283.34);
   --zwart: oklch(0.1785 0 283.34);
+
+  --blok-lichtblauw: light-dark(var(--lichtblauw), var(--donkerblauw));
+  --blok-rozepaars: light-dark(var(--rozepaars), var(--donkerrozepaars));
+  --blok-paars: light-dark(var(--paars), var(--donkerpaars));
+  --blok-wit: light-dark(var(--wit), var(--wit));
+  --blok-blauw: light-dark(var(--blauw), var(--zwart));
+
+  --color: light-dark(var(--wit), var(--wit));
+  --border-color: pink;
+  --color-h1: light-dark(var(--wit), var(--wit));
+  --color-h2: light-dark(var(--wit), var(--wit));
+  --color-h3: light-dark(var(--wit), var(--wit));
+  --color-p: light-dark(var(--wit), var(--wit));
+  --background: light-dark(var(--lichtblauw), var(--donkerblauw));
 }
 
 /**************************
@@ -49,7 +63,9 @@ body {
   margin: 0;
   padding: 1em;
   font-family: "Garden-Delight", system-ui;
-  background-color: var(--lichtblauw);
+  background-color: var(--background);
+  border-color: var(--border-color);
+  color: var(--color);
 
   display: grid;
   gap: 1em;
@@ -65,7 +81,7 @@ body {
 
 h1 {
   text-align: center;
-  color: var(--wit);
+  color: var(--blok-wit);
 }
 
 h2 {
@@ -153,7 +169,7 @@ textarea {
   field-sizing: content;
   min-height: 5lh;
   padding: 1em;
-  caret-color: var(--wit);
+  caret-color: var(--blok-wit);
 }
 
 input,
@@ -165,7 +181,7 @@ fieldset {
   border: none;
   padding: 1em;
   color: var(--wit);
-  background: var(--rozepaars);
+  background: var(--blok-rozepaars);
   margin-block-end: 1em;
 }
 
@@ -180,26 +196,26 @@ legend {
 input:focus,
 textarea:focus,
 button:focus {
-  outline: 0.2em solid var(--rozepaars);
+  outline: 0.2em solid var(--blok-rozepaars);
   outline-offset: 0.2em;
 }
 
 input:valid,
 textarea:valid {
-  border: 1px solid var(--paars);
+  border: 1px solid var(--blok-paars);
 }
 
 input:valid:focus,
 textarea:valid:focus {
-  outline: 0.2em solid var(--lichtblauw);
+  outline: 0.2em solid var(--blok-lichtblauw);
 }
 
 button:hover-state {
-  color: var(--wit);
+  color: var(--blok-wit);
 }
 
 fieldset:valid {
-  background: var(--blauw);
+  background: var(--blok-lichtblauw);
 }
 
 /**************************
@@ -211,7 +227,7 @@ article {
   height: auto;
   min-height: 30em;
   margin: 0;
-  background-color: var(--lichtblauw);
+  background-color: var(--blok-lichtblauw);
   color: var(--wit);
   border-radius: 2em;
   padding: 3em;
@@ -220,7 +236,7 @@ article {
 #films {
   grid-area: films;
 
-  background-color: var(--paars);
+  background-color: var(--blok-paars);
   gap: 3em;
 }
 
@@ -229,7 +245,7 @@ article {
 
   display: grid;
   padding: 3em;
-  background-color: var(--rozepaars);
+  background-color: var(--blok-rozepaars);
   transition: transform 0.2s;
   margin: 0;
   border-radius: 1em;
@@ -261,7 +277,7 @@ ul {
 .div2,
 .div3 {
   padding: 35px;
-  background-color: var(--donkerblauw);
+  background-color: var(--blok-blauw);
   transition: transform 0.2s;
   margin: auto;
   border-radius: 1em;
