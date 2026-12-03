@@ -44,15 +44,23 @@ html {
   box-sizing: border-box;
 }
 
-img {
-  max-width: 10em;
-  height: auto;
-  display: block;
-}
-
 body {
-  font-family: "Garden-delight", system-ui;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 1em;
+  font-family: "Garden-Delight", system-ui;
   background-color: var(--lichtblauw);
+
+  display: grid;
+  gap: 1em;
+
+  grid-template-rows: max-content max-content 1fr;
+
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
 }
 
 h1 {
@@ -62,31 +70,138 @@ h1 {
 
 h2 {
   text-align: center;
+  font-family: "Canelope", system-ui;
 }
 
-h2,
 p {
-  font-family: "canelope", system-ui;
+  font-family: "Canelope", system-ui;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 10em;
+  height: auto;
 }
 
 /**************************
 * MARK: Header
 **************************/
 
-/**************************
-* MARK: Footer
-**************************/
+header {
+  grid-area: header;
+}
+
+nav {
+  grid-area: nav;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
 /**************************
 * MARK: Main
 **************************/
+
 main {
+  grid-area: main;
+
+  width: 100%;
   max-width: 80em;
-  margin: auto;
+  margin-inline: auto;
+  min-width: 0;
+
   display: grid;
   grid-template-columns: 1fr;
+
+  grid-template-areas:
+    "films"
+    "favorieten"
+    "formulier";
+
   gap: 2em;
 }
+
+/**************************
+* MARK: Footer
+**************************/
+
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 5lh;
+  padding: 1em;
+  caret-color: var(--wit);
+}
+
+input,
+textarea {
+  font: inherit;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  color: var(--wit);
+  background: var(--rozepaars);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--rozepaars);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--paars);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--lichtblauw);
+}
+
+button:hover-state {
+  color: var(--wit);
+}
+
+fieldset:valid {
+  background: var(--blauw);
+}
+
 /**************************
 * MARK: Section ...
 **************************/
@@ -96,27 +211,34 @@ article {
   height: auto;
   min-height: 30em;
   margin: 0;
-  background-color: oklch(0.4583 0.122 267.72);
-  color: oklch(0.9725 0.0045 314.8);
+  background-color: var(--lichtblauw);
+  color: var(--wit);
   border-radius: 2em;
   padding: 3em;
 }
 
-article:first-child {
-  display: grid;
-  background-color: oklch(0.5713 0.1568 293.56);
-  padding: 3em;
-  border-radius: 2em;
-  gap: 5em;
+#films {
+  grid-area: films;
+
+  background-color: var(--paars);
+  gap: 3em;
 }
 
 #favorieten {
+  grid-area: favorieten;
+
   display: grid;
   padding: 3em;
   background-color: var(--rozepaars);
   transition: transform 0.2s;
   margin: 0;
   border-radius: 1em;
+}
+
+#bericht {
+  grid-area: formulier;
+  width: 100%;
+  max-width: none;
 }
 
 .parent {
@@ -149,4 +271,48 @@ ul {
 .div2:hover,
 .div3:hover {
   transform: scale(1.1);
+}
+
+/**************************
+* MARK: Responsive - Tablet
+**************************/
+
+@media (width > 30em) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content 1fr max-content;
+
+    grid-template-areas:
+      "header"
+      "main"
+      "footer";
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: center;
+  }
+
+  .parent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/**************************
+* MARK: Responsive - Desktop
+**************************/
+
+@media (width > 50em) {
+  main {
+    grid-template-columns: 1fr;
+
+    grid-template-areas:
+      "films"
+      "favorieten"
+      "formulier";
+  }
+
+  .parent {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }

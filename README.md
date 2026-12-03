@@ -348,3 +348,30 @@ Ik vind het best stroef gaan. Ik denk dat het vooral komt omdat ik coderen heel 
 - Bij favorieten kijken naar hoe ik de tekst naast de afbeelding kan doen
 - Dag/nacht functie
 - div vervangen met ID en grid
+
+# **Week 4**
+
+## **Cookie consent opdracht**
+
+De opdracht was om bij twee verschillende websites (Volkskrant en Paradiso) de cookies te testen op basis van vragen over data; of dat duidelijk is, waar dat heen gaat en hoe je wordt verleid met het ontwerp. Wat mij bijvoorbeeld opviel was dat de button voor het accepteren van alles een opvallende kleur had en/of een grotere button was. Ik was van tevoren al voorzichtig, maar nu ik weet hoeveel van je gegevens naar zoveel externe gaan, zal ik nog beter oppassen voordat ik zomaar dingen ga accepteren puur omdat het makkelijk is.
+
+**Conclusies:**
+
+- Veel data wordt verzameld
+- Deze data gaat naar velen exterene maar ook voor hunzelf: dat gebruiken ze dan voor reclame of onderzoek.
+
+![Cookie consent](readme-images/week4/cookie-consent-opdracht.png)
+
+## **Check-out voor maandag 30/11/26**
+
+**Wat zijn HTML landmark role elements?**
+
+<main> <footer> <header>
+
+**Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+
+- H1 voor titels
+- H2 voor kopjes
+- H3 voor subkopjes
+  **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
+  Ik had altijd al dat ik niet gelijk de cookies accepteer. Meestal weiger ik of alleen essentiele cookies. Deze workshop heeft dus niet heel veel veranderd qua gedrag maar wel meer geinformeerd.

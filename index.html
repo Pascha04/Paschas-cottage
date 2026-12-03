@@ -28,7 +28,7 @@
     </header>
 
     <main>
-      <article>
+      <article id="films">
         <h2><a>Kies een film</a></h2>
 
         <div class="parent">
@@ -71,6 +71,49 @@
         </ul>
         <p>Nog een alinea...</p>
       </article>
+      <form id="bericht">
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Naam
+            <input type="text" name="naam" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+          <label>
+            Email
+            <input type="email" name="mail" required />
+          </label>
+          <label>
+            <input type="checkbox" required />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <label>
+            Berichtje
+            <textarea name="bericht" required></textarea>
+            <button>Versturen</button>
+          </label>
+        </fieldset>
+      </form>
+
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="03023a33-e980-43c6-bcae-648c4860a1a0"
+        />
+      </form>
     </main>
+    <footer></footer>
   </body>
 </html>
