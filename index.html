@@ -19,6 +19,11 @@
   <body>
     <header>
       <h1>Het filmarchief</h1>
+      <img
+        id="spotlight"
+        src="images/spotlight-illustratie.png"
+        alt="spotlight illustratie"
+      />
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -59,47 +64,56 @@
         <h2><b>Mijn favorieten</b></h2>
         <ul>
           <li>
-            <p>Weak hero</p>
-            <img src="images/httpspin.it37Zzj1wZ8.jpg" alt="Weak hero" />
+            <section id="film-info">
+              <img
+                src="images/httpspin.it5U7RgMF31.jpg"
+                alt="Thor ragnarok"
+              />
+
+              <section>
+                <h3>Thor ragnarok</h3>
+                <p>thor thor en loki</p>
+              </section>
+            </section>
+          </li>
           </li>
           <li>
-            <img src="images/httpspin.it37Zzj1wZ8.jpg" alt="Weak hero" />
+            <img src="images/httpspin.itqiqUvselC.jpg" alt="Stand by me" />
           </li>
           <li>
-            <img src="images/httpspin.it37Zzj1wZ8.jpg" alt="Weak hero" />
+            <img src="images/httpspin.it7EQjmebie.jpg" alt="Ready or not" />
           </li>
         </ul>
         <p>Nog een alinea...</p>
       </article>
       <form id="bericht">
-        <fieldset>
-          <legend>Jouw berichtje</legend>
+        <fieldset id="filmverzoeken">
+          <legend><h2>Een film verzoeken</h2></legend>
           <label>
-            Naam
+            <h3>Naam film:</h3>
             <input type="text" name="naam" />
           </label>
         </fieldset>
 
         <fieldset>
-          <legend>Even checken</legend>
+          <legend><h2>Even checken</h2></legend>
           <label>
-            Email
+            <h3>Email</h3>
             <input type="email" name="mail" required />
           </label>
           <label>
             <input type="checkbox" required />
-            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
-            maar wil voor welke prijs dan ook, voor altijd.
+            Ik ga akkoord dat mijn suggestie wordt verwerkt.
           </label>
           <label>
             <input type="checkbox" checked />
-            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+            Ik wil updates krijgen over alle films die worden toegevoegd.
           </label>
         </fieldset>
 
         <fieldset>
           <label>
-            Berichtje
+            Iets dat ik erover moet weten
             <textarea name="bericht" required></textarea>
             <button>Versturen</button>
           </label>

@@ -40,7 +40,6 @@ html {
   --blok-blauw: light-dark(var(--blauw), var(--zwart));
 
   --color: light-dark(var(--wit), var(--wit));
-  --border-color: pink;
   --color-h1: light-dark(var(--wit), var(--wit));
   --color-h2: light-dark(var(--wit), var(--wit));
   --color-h3: light-dark(var(--wit), var(--wit));
@@ -77,6 +76,14 @@ body {
     "nav"
     "main"
     "footer";
+}
+
+#spotlight {
+  position: absolute;
+  size-adjust: initial;
+  top: 20px;
+  right: 20px;
+  width: 10%;
 }
 
 h1 {
@@ -177,6 +184,14 @@ textarea {
   font: inherit;
 }
 
+#filmverzoeken {
+  border: none;
+  padding: 1em;
+  color: var(--wit);
+  background: var(--blok-rozepaars);
+  margin-block-end: 1em;
+}
+
 fieldset {
   border: none;
   padding: 1em;
@@ -254,7 +269,8 @@ article {
 #bericht {
   grid-area: formulier;
   width: 100%;
-  max-width: none;
+  max-width: 30em;
+  justify-self: center;
 }
 
 .parent {
@@ -262,6 +278,17 @@ article {
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(1, 1fr);
   gap: 2em 2em;
+}
+
+#film-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 2em;
+}
+
+#film-info img {
+  width: 10em;
+  flex-shrink: 0;
 }
 
 ul {
@@ -290,7 +317,7 @@ ul {
 }
 
 /**************************
-* MARK: Responsive - Tablet
+* MARK: Kleine grootte
 **************************/
 
 @media (width > 30em) {
@@ -315,7 +342,7 @@ ul {
 }
 
 /**************************
-* MARK: Responsive - Desktop
+* MARK: Laptop grootte
 **************************/
 
 @media (width > 50em) {
