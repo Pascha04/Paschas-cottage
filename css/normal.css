@@ -3,8 +3,8 @@
 **************************/
 
 @font-face {
-  font-family: "Canelope";
-  src: url(../fonts/canelope-demo-regular.ttf);
+  font-family: "Daporia";
+  src: url(../fonts/Daporia-OGz7d.ttf);
   font-weight: 400;
   font-style: normal;
 }
@@ -77,6 +77,27 @@ body {
     "main"
     "footer";
 }
+html:has(#darkmode:checked) {
+  color-scheme: dark;
+
+  --lichtblauw: var(--blauwzwart);
+  --paars: var(--donkerpaars);
+  --rozepaars: var(--donkerrozepaars);
+  --wit: var(--wit);
+}
+
+#darkmode {
+  opacity: 0;
+  position: absolute;
+}
+
+#darkmode + img {
+  content: url(../images/spotlight-illustratie.png);
+}
+
+#darkmode:checked + img {
+  content: url(../images/spotlight-illustratie-uit.png);
+}
 
 #spotlight {
   position: absolute;
@@ -93,11 +114,11 @@ h1 {
 
 h2 {
   text-align: center;
-  font-family: "Canelope", system-ui;
+  font-family: "Daporia", system-ui;
 }
 
 p {
-  font-family: "Canelope", system-ui;
+  font-family: "Daporia", system-ui;
 }
 
 img {
@@ -128,6 +149,54 @@ nav ul {
   list-style: none;
   padding: 0;
   margin: 0;
+}
+
+/* weak hero class */
+.div1 {
+  animation: float1 3s ease-in-out infinite;
+}
+
+@keyframes float1 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(-8px, -12px);
+  }
+}
+
+/* ponyo */
+.div2 {
+  animation: float2 4s ease-in-out infinite;
+}
+
+@keyframes float2 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(8px, 10px);
+  }
+}
+
+/* into the spiderverse */
+.div3 {
+  animation: float3 3.5s ease-in-out infinite;
+}
+
+@keyframes float3 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(10px, -8px);
+  }
 }
 
 /**************************
@@ -166,7 +235,7 @@ label {
   gap: 0.25em;
   margin-block-end: 1em;
 
-  font-family: "Canelope", system-ui;
+  font-family: "Daporia", system-ui;
 }
 
 label:has(input[type="checkbox"]) {
@@ -253,7 +322,7 @@ article {
 #films {
   grid-area: films;
 
-  background-color: var(--blok-paars);
+  background-color: none;
   gap: 3em;
 }
 
@@ -315,7 +384,7 @@ ul {
 .div1:hover,
 .div2:hover,
 .div3:hover {
-  transform: scale(1.1);
+  scale: 1.1;
 }
 
 /**************************
