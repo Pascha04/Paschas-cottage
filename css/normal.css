@@ -21,7 +21,7 @@
 **************************/
 
 html {
-  color-scheme: light dark;
+  color-scheme: light;
   --lichtblauw: oklch(0.4583 0.122 267.72);
   --rozepaars: oklch(0.6047 0.1504 319.74);
   --paars: oklch(0.5713 0.1568 293.56);
@@ -77,13 +77,25 @@ body {
     "main"
     "footer";
 }
+
+body > a:first-of-type {
+  position: absolute;
+  padding: 1em;
+  background: var(--blok-lichtblauw);
+  color: var(--blok-rozepaars);
+  border-radius: 0.3em;
+  margin: 1em;
+  transition: 0.2s;
+  top: -5em;
+}
+body > a:first-of-type:focus {
+  top: 0;
+  outline: 0.2em dashed var(--blok-paars);
+  outline-offset: 0.2em;
+}
+
 html:has(#darkmode:checked) {
   color-scheme: dark;
-
-  --lichtblauw: var(--blauwzwart);
-  --paars: var(--donkerpaars);
-  --rozepaars: var(--donkerrozepaars);
-  --wit: var(--wit);
 }
 
 #darkmode {
@@ -101,7 +113,6 @@ html:has(#darkmode:checked) {
 
 #spotlight {
   position: absolute;
-  size-adjust: initial;
   top: 20px;
   right: 20px;
   width: 10%;
@@ -151,7 +162,6 @@ nav ul {
   margin: 0;
 }
 
-/* weak hero class */
 .div1 {
   animation: float1 3s ease-in-out infinite;
 }
@@ -167,7 +177,6 @@ nav ul {
   }
 }
 
-/* ponyo */
 .div2 {
   animation: float2 4s ease-in-out infinite;
 }
@@ -183,7 +192,6 @@ nav ul {
   }
 }
 
-/* into the spiderverse */
 .div3 {
   animation: float3 3.5s ease-in-out infinite;
 }
@@ -273,7 +281,7 @@ fieldset {
 
 legend {
   background: inherit;
-  width: 100%;
+  width: 107%;
   margin: 0 -1em;
   padding: 0.5em 1em 0;
   font-weight: bold;
@@ -385,6 +393,7 @@ ul {
 .div2:hover,
 .div3:hover {
   scale: 1.1;
+  transform: none;
 }
 
 /**************************
