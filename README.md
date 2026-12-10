@@ -375,3 +375,10 @@ De opdracht was om bij twee verschillende websites (Volkskrant en Paradiso) de c
 - H3 voor subkopjes
   **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
   Ik had altijd al dat ik niet gelijk de cookies accepteer. Meestal weiger ik of alleen essentiele cookies. Deze workshop heeft dus niet heel veel veranderd qua gedrag maar wel meer geinformeerd.
+
+## **Userflow/wireframe website**
+
+Ik heb in een tweetal gekeken naar welke website ik vaak gebruik en dat is Pinterest.
+![Cookie consent](readme-images/week4/userflow-pinterest.png)
+![Cookie consent](readme-images/week4/wireframe-pinterest.png)
+![Cookie consent](readme-images/week4/dark-elements.png)
